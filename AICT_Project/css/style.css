@@ -1,0 +1,104 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #191919 !important;
+  color: #e2e8f0 !important;
+}
+
+/* Hero background image */
+.hero {
+  background-image: url("../images/01-hero-background.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  padding: 100px 20px;
+  text-align: center;
+}
+
+.hero h1 {
+  color: white;
+}
+
+.hero p {
+  color: white;
+}
+
+/* Card — HIBP style dark */
+.card {
+  background: #1f1f1f !important;
+  color: #e2e8f0 !important;
+  border: 1px solid #333;
+}
+
+/* Hover — lighter */
+.card:hover {
+  background: #2a2a2a !important;
+}
+
+/* Section icons */
+.section-icon {
+  width: 70px;
+  height: 70px;
+  margin-bottom: 10px;
+}
+
+/* Tool icons */
+.tool-icon {
+  width: 50px;
+  height: 50px;
+  margin-bottom: 10px;
+}
+
+/* Search box — dark */
+#searchBox {
+  background: #1f1f1f !important;
+  color: #e2e8f0 !important;
+  border: 1px solid #333;
+}
+
+#searchBox:focus {
+  background: #1f1f1f !important;
+  color: #e2e8f0 !important;
+  border-color: #1A8CFF;
+  box-shadow: 0 0 0 0.2rem rgba(26, 140, 255, 0.25);
+}
+
+#searchBox::placeholder {
+  color: #64748b;
+}
+
+/* Footer */
+footer {
+  background: #0d0d0d !important;
+  color: #94a3b8 !important;
+}
+
+/* Responsive layout: equal cards across every row of each grid. */
+body { min-height: 100vh; display: flex; flex-direction: column; }
+body > footer { margin-top: auto !important; }
+body > section:last-of-type { padding-bottom: 2rem !important; }
+.card-grid.row {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-auto-rows: 1fr;
+  gap: 1rem;
+  margin: 0;
+}
+.card-grid > .col { width: 100%; min-width: 0; padding: 0; }
+.card-grid > .col > .card {
+  height: 100%;
+  margin-bottom: 0 !important;
+  overflow-wrap: anywhere;
+}
+.card-grid .card > .btn { margin-top: auto; }
+.card-grid .text-center > img { align-self: center; }
+.tool-icon, .section-icon { object-fit: contain; max-width: 100%; }
+.filter-buttons { display: flex; flex-wrap: wrap; justify-content: center; gap: .5rem; }
+.hero { padding: clamp(3rem, 9vw, 6.25rem) 1rem; }
+form.card { width: 100%; max-width: 720px; margin-inline: auto; }
+@media (max-width: 991.98px) {
+  .card-grid.row { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 575.98px) {
+  .card-grid.row { grid-template-columns: minmax(0, 1fr); }
+  .card-grid .card, form.card { padding: 1rem !important; }
+}
