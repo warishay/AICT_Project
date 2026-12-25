@@ -21,7 +21,7 @@
     <div class="collapse navbar-collapse" id="menu">
       <ul class="navbar-nav ms-auto">
         <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
-        <li class="nav-item"><a class="nav-link active" href="tools.html">OSINT</a></li>
+        <li class="nav-item"><a class="nav-link active" href="osint.html">OSINT</a></li>
         <li class="nav-item"><a class="nav-link" href="security.html">Security</a></li>
         <li class="nav-item"><a class="nav-link" href="learning.html">Learning</a></li>
         <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
@@ -38,7 +38,7 @@
     <input type="text" id="searchBox" class="form-control mb-3"
            placeholder="Search tool..." oninput="searchTools()">
 
-    <div class="text-center mb-4">
+    <div class="text-center mb-4 filter-buttons">
       <button class="btn btn-info btn-sm" onclick="filterCategory('all')">All</button>
       <button class="btn btn-outline-info btn-sm" onclick="filterCategory('email')">Email</button>
       <button class="btn btn-outline-info btn-sm" onclick="filterCategory('username')">Username</button>
@@ -46,10 +46,10 @@
       <button class="btn btn-outline-info btn-sm" onclick="filterCategory('image')">Image</button>
     </div>
 
-    <div class="row" id="toolList">
+    <div class="row card-grid" id="toolList">
 
       <div class="col tool-card" data-name="have i been pwned" data-category="email">
-        <div class="card bg-secondary text-white p-3 mb-3 h-100">
+        <div class="card bg-secondary text-white p-3 mb-3">
           <img src="images/05-have-i-been-pwned.png" alt="HIBP" class="tool-icon">
           <h5 class="text-info">Have I Been Pwned</h5>
           <p>Email</p>
@@ -59,19 +59,17 @@
       </div>
 
       <div class="col tool-card" data-name="sherlock" data-category="username">
-        <div class="card bg-secondary text-white p-3 mb-3 h-100">
+        <div class="card bg-secondary text-white p-3 mb-3">
           <img src="images/06-sherlock.png" alt="Sherlock" class="tool-icon">
           <h5 class="text-info">Sherlock</h5>
-          
           <p>Username</p>
           <p>Find a username across 400+ websites.</p>
-          
           <button class="btn btn-info btn-sm" onclick="openTool('Sherlock','https://github.com/sherlock-project/sherlock')">Open Tool</button>
         </div>
       </div>
 
       <div class="col tool-card" data-name="hunter.io" data-category="email">
-        <div class="card bg-secondary text-white p-3 mb-3 h-100">
+        <div class="card bg-secondary text-white p-3 mb-3">
           <img src="images/07-hunter-io.png" alt="Hunter" class="tool-icon">
           <h5 class="text-info">Hunter.io</h5>
           <p>Email</p>
@@ -81,7 +79,7 @@
       </div>
 
       <div class="col tool-card" data-name="shodan" data-category="domain">
-        <div class="card bg-secondary text-white p-3 mb-3 h-100">
+        <div class="card bg-secondary text-white p-3 mb-3">
           <img src="images/08-shodan.png" alt="Shodan" class="tool-icon">
           <h5 class="text-info">Shodan</h5>
           <p>Domain</p>
@@ -91,7 +89,7 @@
       </div>
 
       <div class="col tool-card" data-name="virustotal" data-category="domain">
-        <div class="card bg-secondary text-white p-3 mb-3 h-100">
+        <div class="card bg-secondary text-white p-3 mb-3">
           <img src="images/09-virustotal.png" alt="VirusTotal" class="tool-icon">
           <h5 class="text-info">VirusTotal</h5>
           <p>Domain</p>
@@ -101,7 +99,7 @@
       </div>
 
       <div class="col tool-card" data-name="wayback machine" data-category="domain">
-        <div class="card bg-secondary text-white p-3 mb-3 h-100">
+        <div class="card bg-secondary text-white p-3 mb-3">
           <img src="images/10-wayback-machine.png" alt="Wayback" class="tool-icon">
           <h5 class="text-info">Wayback Machine</h5>
           <p>Domain</p>
@@ -111,7 +109,7 @@
       </div>
 
       <div class="col tool-card" data-name="whatsmyname" data-category="username">
-        <div class="card bg-secondary text-white p-3 mb-3 h-100">
+        <div class="card bg-secondary text-white p-3 mb-3">
           <img src="images/11-whatsmyname.png" alt="WhatsMyName" class="tool-icon">
           <h5 class="text-info">WhatsMyName</h5>
           <p>Username</p>
@@ -121,7 +119,7 @@
       </div>
 
       <div class="col tool-card" data-name="censys" data-category="domain">
-        <div class="card bg-secondary text-white p-3 mt-3 mb-3  ">
+        <div class="card bg-secondary text-white p-3 mb-3">
           <img src="images/12-censys.png" alt="Censys" class="tool-icon">
           <h5 class="text-info">Censys</h5>
           <p>Domain</p>
@@ -131,7 +129,7 @@
       </div>
 
       <div class="col tool-card" data-name="exiftool" data-category="image">
-        <div class="card bg-secondary text-white p-3 mt-3 mb-3 ">
+        <div class="card bg-secondary text-white p-3 mb-3">
           <img src="images/13-exiftool.png" alt="ExifTool" class="tool-icon">
           <h5 class="text-info">ExifTool</h5>
           <p>Image</p>
@@ -141,7 +139,7 @@
       </div>
 
       <div class="col tool-card" data-name="google dorks" data-category="domain">
-        <div class="card bg-secondary text-white p-3 mt-3 mb-3 ">
+        <div class="card bg-secondary text-white p-3 mb-3">
           <img src="images/14-google-dorks.png" alt="Google Dorks" class="tool-icon">
           <h5 class="text-info">Google Dorks</h5>
           <p>Domain</p>
